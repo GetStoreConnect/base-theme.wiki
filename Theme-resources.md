@@ -1,0 +1,1 @@
+From v19 JS and CSS are rendered in a different form using require tags. The `{% require "" %}` helps to render JS or CSS only when needed.
