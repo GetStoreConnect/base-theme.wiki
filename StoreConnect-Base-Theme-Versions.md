@@ -2,11 +2,11 @@ As StoreConnect continues to advance quickly, we maintain three major branches t
 
 ## Main Branch
 
-Supports StoreConnect v18.0.0.beta.1 (latest beta release).
+Supports StoreConnect v21.0.0
 
-### v18 Branch
+### v20 Branch
 
-Provides support for StoreConnect v16, v17, and v18.
+Provides support for StoreConnect v16, v17, v18 and v19.
 
 ### v19 Branch
 
